@@ -399,7 +399,7 @@ class State:
 	func _init():
 		print("Hello!")
 ```
-#### Formatting
+## Formatting
 General (editor defaults
 : use a single `LF` to terminate lines
 : use UTF-8 witout byte order mark
@@ -449,7 +449,7 @@ Numbers
 : Use lowercase for hex
 : Use `_` to break up large strings of digits
 
-#### Naming Conventions
+### Naming Conventions
 
 Type | Convention | example
 -|-|-
@@ -485,7 +485,7 @@ Enums and constants
 * Each enum member should be all caps on its own line
 *
 
-#### Code order
+### Code order
 ```
 01. @tool, @icon, @static_unload
 02. class_name
@@ -541,7 +541,7 @@ Methods and static functions
 * Then other public methods
 * then private methods
 
-#### Static typing
+### Static typing
 **Avoid the following**
 ```
 # Typed as int, but it could be that float was intended.
@@ -555,13 +555,13 @@ var value := complex_function()
 ```
 
 
-## Static typing in GDScript
+# Static typing in GDScript
 https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/static_typing.html
-#### Some settings
+## Some settings
 * Text Editor > Completion > Add Type Hints (editor settings)
 * consider using some warnings that will be described below
 
-#### How to use
+## How to use
 `var name: type = val`
 or 
 `var name := val` to infer the type
@@ -610,7 +610,7 @@ Specify the element type of an Array
 TODO: statically typed dictionary
 
 
-#### Type Casting
+## Type Casting
 ` var player := body as PlayerController`
 * will be `null` when `body is PlayerController` is false
 
@@ -632,7 +632,7 @@ Safe Lines
 : Shown with green line numbers in the editor (gray for unsafe lines)
 
 
-#### Warning system and safe counterparts to unsafe operations
+## Warning system and safe counterparts to unsafe operations
 https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/warning_system.html
 
 To enable: Project Settings -> Debug -> GDScript (with **Advanced settings** enabled
@@ -661,7 +661,7 @@ func _on_body_entered(body: Node2D) -> void:
 		label.text = name
 ```
 
-#### Cases where you can't specify types
+## Cases where you can't specify types
 * Individual elements in an array
 * Nested types i.e. typed array of typed arrays
 
@@ -852,6 +852,6 @@ Host file system
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE2OTUxMjU4MzEsMTY5NTAyNjI4MCwtMT
-g3Mjc5OTY2Nl19
+eyJoaXN0b3J5IjpbLTg4NTM0OTc3LDE2OTUwMjYyODAsLTE4Nz
+I3OTk2NjZdfQ==
 -->
