@@ -1,5 +1,5 @@
 # Godot-rust
-## Intro
+# 1 Intro
 https://godot-rust.github.io/book/
 https://godot-rust.github.io/book/index.html
 `godot-rust`
@@ -24,7 +24,7 @@ extension
 The API docs: https://godot-rust.github.io/docs/gdext/master/godot/
 
 
-### Setup
+## 2.1 Setup
 https://godot-rust.github.io/book/intro/setup.html
 
 * environment variable 
@@ -38,7 +38,7 @@ https://godot-rust.github.io/book/intro/setup.html
 	* still required to use `api-custom` feature
 	* fore more info see https://godot-rust.github.io/book/toolchain/godot-version.html
 
-### Hello World
+## 2.2 Hello World
 ```
 📂 project_dir
 │
@@ -158,10 +158,10 @@ impl Player{
 `cargo build`
 : The first run took about 5 minutes, and was mostly building dependencies
 
-#### `.gdextension` file
+### `.gdextension` file
 Tells godot how to load the compiled extension
 
-##### The `[configuration]` section
+#### The `[configuration]` section
 `entry_symbol`
 : the entry point
 * must be `"gdext_rust_init"` -- this can be configured
@@ -371,8 +371,9 @@ label.set_text(&lastString);
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIxMzA0OTgxNTMsLTE3NTUzMDQ4NDMsLT
-ExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3NjEsLTIwNTQ2
-MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIsLTczMzE4Mj
-c2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUzM119
+eyJoaXN0b3J5IjpbLTE1MzcwNDQzMDYsLTIxMzA0OTgxNTMsLT
+E3NTUzMDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1
+MDM3NjEsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOT
+MxMTIsLTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUz
+M119
 -->
