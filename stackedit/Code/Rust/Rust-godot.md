@@ -173,13 +173,13 @@ Tells godot how to load the compiled extension
 : if `true` then the extension will reload when the editor window loses and regains focus
 * see https://github.com/godotengine/godot/pull/80284
 
-##### The `[libraries]` section
+#### The `[libraries]` section
 : contains the path to the binary files
 * in `os.dist.arch = "res://..."` format
 * see [GDExtension Docs](https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/gdextension_cpp_example.html#using-the-gdextension-module) for allowed keys
 * At a minimum the current os in debug mode must be specified
 
-#### Troubleshooting first-time setup
+### Troubleshooting first-time setup
 * run `cargo build`
 * does `Cargo.toml` have `crate-type = ["cdylib"]`
 * in `my-extension.gdextension` must have `entry_symbol= "gdext_rust_init"`
@@ -198,7 +198,7 @@ Tells godot how to load the compiled extension
 
 ### lib.rs details
 
-##### Entry point
+#### Entry point
 ```rust
 use godot::prelude::*;
 struct MyExtension;
@@ -211,7 +211,7 @@ unsafe impl ExtensionLibrary for MyExtension {}
 * `impl ExtensionLibrary` - must be marked with the `#[gdextension]` attribute
 	* will declare the entry point, proc-macros handle the details
 
-##### Rust class
+#### Rust class
 Declared like 
 ```rust
 use godot::prelude::*;
@@ -235,7 +235,7 @@ struct Player {
 	* the name can be whatever but `base` is a common convention
 	* If the field is not declared, then the base object cannot be accessed via `self`
 
-##### Method Declaration
+#### Method Declaration
 the `init` method corresponds to GDScript's `_init()` function
 ```rust
 use godot::classes::ISprite2D;
@@ -266,7 +266,7 @@ impl ISprite2D for Player {
 * explicit method calls are required in situations where properties are used in gdscript
 * use `self.base()` or `self.base_mut()` instead of just `self.base` to access base class methods
 
-##### Custom rust api 
+#### Custom rust api 
 
 ```rust
 #[godot_api]
@@ -287,7 +287,7 @@ impl Player {
 	* can be emitted with `base_mut().emit_signal("signal_name",...);`
 * API attributes often follow GDScript keywords: `class` `func` `signal` `export` `var`
 
-## Using the godot API
+# 3 Using the godot API
 https://godot-rust.github.io/book/godot-api/index.html
 Chapter 4 [Registering Rust symbols](https://godot-rust.github.io/book/register/index.html) will go into details about registering symbols
 
@@ -371,7 +371,7 @@ label.set_text(&lastString);
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE1MzcwNDQzMDYsLTIxMzA0OTgxNTMsLT
+eyJoaXN0b3J5IjpbLTE4ODk0MzExMTgsLTIxMzA0OTgxNTMsLT
 E3NTUzMDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1
 MDM3NjEsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOT
 MxMTIsLTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUz
