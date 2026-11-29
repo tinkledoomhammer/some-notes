@@ -291,12 +291,12 @@ impl Player {
 https://godot-rust.github.io/book/godot-api/index.html
 Chapter 4 [Registering Rust symbols](https://godot-rust.github.io/book/register/index.html) will go into details about registering symbols
 
-### Built -in types
+## 3.1 Built -in types
 * Found in `godot::builtin`
 * many are also in `godot::prelude`
 * They map one-one with the GDScript names in most cases
 
-#### List
+### List of Types
 
 * Simple Types
 	* `bool`
@@ -326,7 +326,7 @@ Chapter 4 [Registering Rust symbols](https://godot-rust.github.io/book/register/
 	* `Color`
 	* `RID` (resource id)
 	
-#### Binding to rust
+### Binding to rust
 
 GDScript | Rust | Example
 --|--|--
@@ -351,7 +351,7 @@ or `Array[Variant]` | or `Array<Variant>` |
 	* Constructing `StringName` from `&str` or `String` is expensive
 		* C-string literals i.e. `c"hello"` is faster but holds on to memory until shutdown
 
-#### String Types
+### String Types
 Godot APIs will accept references of the desired type, i.e. `&GString` or rust string types (`&str`, `&String`).
 To pass one Godot type where another is desired, use `.arg()` i.e.
 ```rust
@@ -366,14 +366,14 @@ label.set_text(&gstring);
 label.set_text(&lastString);
 ```
 
-#### Arrays and Dictionaries
+### Arrays and Dictionaries
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE4ODk0MzExMTgsLTIxMzA0OTgxNTMsLT
-E3NTUzMDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1
-MDM3NjEsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOT
-MxMTIsLTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUz
-M119
+eyJoaXN0b3J5IjpbMTI1Mzc0OTIyOSwtMjEzMDQ5ODE1MywtMT
+c1NTMwNDg0MywtMTEyNDYxMzE2MCw2NzQyNTM4ODAsLTg4MDUw
+Mzc2MSwtMjA1NDYyMDMzNCwtMTI5MzY5MzAwOSwtMTg2MDA5Mz
+ExMiwtNzMzMTgyNzY1LC0xMzkzMTc3ODgwLC0xNzExMjAwNTMz
+XX0=
 -->
