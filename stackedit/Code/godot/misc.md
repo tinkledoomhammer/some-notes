@@ -20,8 +20,15 @@ func _on_button_pressed():
 	add_child(enemy)
 
 ```
+# Tool mode
+`@tool`
+: the annotation allows scripts to be run inside the editor instead of only in the game
+https://docs.godotengine.org/en/stable/tutorials/plugins/running_code_in_the_editor.html
+
+
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTMxMjM5MDkxMywxNjA4MTEwOTQxXX0=
+eyJoaXN0b3J5IjpbMjg4OTM2NDU0LC0zMTIzOTA5MTMsMTYwOD
+ExMDk0MV19
 -->
