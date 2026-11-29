@@ -1,10 +1,10 @@
 
-## Background Loading
+# Background Loading
 https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html#doc-background-loading
 
 
 
-### Example
+## Example
 ```python
 const ENEMY_SCENE_PATH : String = "Enemy.tscn"
 
@@ -23,5 +23,5 @@ func _on_button_pressed():
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTYwODExMDk0MV19
+eyJoaXN0b3J5IjpbLTMxMjM5MDkxMywxNjA4MTEwOTQxXX0=
 -->
