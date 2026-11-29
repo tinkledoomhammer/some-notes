@@ -822,11 +822,11 @@ Host file system
 	* using all lower-case seems like the best resolution
 * 
 
-### Resources
+## Resources
 
-### Singletons (Autoload)
+## Singletons (Autoload)
 
-### Using SceneTree
+## Using SceneTree
 
 ### Scene Unique Nodes
 
@@ -852,6 +852,6 @@ Host file system
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTI1MDY3NDg5NSwxNjk1MDI2MjgwLC0xOD
-cyNzk5NjY2XX0=
+eyJoaXN0b3J5IjpbODE5NjU4NTcwLDE2OTUwMjYyODAsLTE4Nz
+I3OTk2NjZdfQ==
 -->
