@@ -352,6 +352,7 @@ or `Array[Variant]` | or `Array<Variant>` |
 		* C-string literals i.e. `c"hello"` is faster but holds on to memory until shutdown
 
 ### String Types
+
 Godot APIs will accept references of the desired type, i.e. `&GString` or rust string types (`&str`, `&String`).
 To pass one Godot type where another is desired, use `.arg()` i.e.
 ```rust
@@ -388,9 +389,9 @@ label.set_text(&lastString);
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTgxMTc0ODQ4MywtMjEzMDQ5ODE1MywtMT
-c1NTMwNDg0MywtMTEyNDYxMzE2MCw2NzQyNTM4ODAsLTg4MDUw
-Mzc2MSwtMjA1NDYyMDMzNCwtMTI5MzY5MzAwOSwtMTg2MDA5Mz
-ExMiwtNzMzMTgyNzY1LC0xMzkzMTc3ODgwLC0xNzExMjAwNTMz
-XX0=
+eyJoaXN0b3J5IjpbLTEwNDIxMzUxMjUsLTgxMTc0ODQ4MywtMj
+EzMDQ5ODE1MywtMTc1NTMwNDg0MywtMTEyNDYxMzE2MCw2NzQy
+NTM4ODAsLTg4MDUwMzc2MSwtMjA1NDYyMDMzNCwtMTI5MzY5Mz
+AwOSwtMTg2MDA5MzExMiwtNzMzMTgyNzY1LC0xMzkzMTc3ODgw
+LC0xNzExMjAwNTMzXX0=
 -->
