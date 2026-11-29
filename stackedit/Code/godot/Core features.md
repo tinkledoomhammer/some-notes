@@ -1,32 +1,32 @@
 # Core features
 https://docs.godotengine.org/en/stable/tutorials/scripting/index.html#core-features
 
-## How to read the Godot API
+# How to read the Godot API
 
-## Debug
+# Debug
 
-## Idle and Physics processing
+# Idle and Physics processing
 
-## Groups
+# Groups
 
-## Nodes and scene instances
+# Nodes and scene instances
 
-## Overridable functions
+# Overridable functions
 
-## Cross-language scripting
+# Cross-language scripting
 
-## Creating script templates
+# Creating script templates
 
-## Evaluating expressions
+# Evaluating expressions
 
-## Change scenes manually
+# Change scenes manually
 
-## Instancing with signals
+# Instancing with signals
 
 
-## Pausing games and process mode
+# Pausing games and process mode
 
-## File system
+# File system
 Example:
 ```
 /project.godot
@@ -54,24 +54,25 @@ User path
 Host file system
 : technically accessible but not recommended
 
-### Drawbacks
+## Drawbacks
 * moving assets will break existing references to those assets
 	* moving, renaming, etc in the Godot editor will result in fewer broken references
 * in windows and macOS path names are case insinsitive
 	* using all lower-case seems like the best resolution
 * 
 
-## Resources
+# Resources
 
-## Singletons (Autoload)
+# Singletons (Autoload)
 
-## Using SceneTree
+# Using SceneTree
 
-## Scene Unique Nodes
+# Scene Unique Nodes
 
-## Logging
+# Logging
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTkxMTcyMjQ5MiwtMTY1NzA5ODg1XX0=
+eyJoaXN0b3J5IjpbLTEwMzM2NjE4NDksLTkxMTcyMjQ5MiwtMT
+Y1NzA5ODg1XX0=
 -->
