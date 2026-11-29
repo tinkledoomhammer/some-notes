@@ -369,9 +369,22 @@ label.set_text(&lastString);
 ### Arrays and Dictionaries
 
 
+## 3.2 Objects
+## 3.3 Calling functions
+# 4 Registering Rust Symbols
+## 4.1 Classes
+## 4.2 Functions
+## 4.3 Constructors
+## 4.4 Properties
+## 4.5 Signals
+## 4.6 Constants
+## 4.7 Script-Virtual Functions
+
+# 5
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTI1Mzc0OTIyOSwtMjEzMDQ5ODE1MywtMT
+eyJoaXN0b3J5IjpbLTM5MjAzNzcwMywtMjEzMDQ5ODE1MywtMT
 c1NTMwNDg0MywtMTEyNDYxMzE2MCw2NzQyNTM4ODAsLTg4MDUw
 Mzc2MSwtMjA1NDYyMDMzNCwtMTI5MzY5MzAwOSwtMTg2MDA5Mz
 ExMiwtNzMzMTgyNzY1LC0xMzkzMTc3ODgwLC0xNzExMjAwNTMz
