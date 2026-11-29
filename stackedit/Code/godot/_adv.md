@@ -1,4 +1,4 @@
-## GDScript: An introduction to dynamic languages
+# GDScript: An introduction to dynamic languages
 
 https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_advanced.html
 
@@ -35,7 +35,7 @@ class ForwardIterator:
 var iter = ForwardIterator.new(0,6,2)
 for i in iter: print(i) # 0,2,4
 ```
-### Duck typing
+## Duck typing
 use `object.has_method("methodName")`
 ```
 func _on_object_hit(object):
@@ -44,14 +44,14 @@ func _on_object_hit(object):
 ```
 
 
-## GDScript exported properties
+# GDScript exported properties
 https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exports.html
 
 * Exported properties are saved along with resources (like the scene)
 * They are available for editing in the property editor
 * Exporting is done using the `@export` annotation
 * Export variables must be initialized to a constant expression and/or have a type specifier
-#### Basic Use
+### Basic Use
 ```
 @export var number = 4
 @export var other: int
@@ -60,7 +60,7 @@ https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exp
 @export var node: Node
 ```
 
-#### Grouping export
+### Grouping export
 * `@export_goup("group")` to group all subsequent exports
 * end by using a different export group
 	* an empty string is equivalent to no group
@@ -71,7 +71,7 @@ https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exp
 	* categories are higher level than groups
 	* they aren't collapsible
 	* they are presented visually in the same style as parent classes
-#### Strings as paths
+### Strings as paths
 ```
 @export_file var f
 @export_dir var d
@@ -82,7 +82,7 @@ https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exp
 @export_global_dir var gd
 ```
 Also: `@export_multiline var text`
-#### Limiting editor input ranges
+### Limiting editor input ranges
 ```
 # Basic format : @export(min,max,increment)
 @export_range(0,20) var i1
@@ -102,7 +102,7 @@ String args
 * `"radians_as_degrees"` used for angles because built-in functions use radians
 	* also sets the degree sign as the suffix: `°`
 
-#### Easing hints
+### Easing hints
 `@export_exp_easing var num`
 : exports a floating-poit property with an easing editor widget
 * additional hints can be provided as string args
@@ -110,12 +110,12 @@ String args
 	* `"positive_only"` limits values to be $>=0$
 
 
-#### Colors
+### Colors
 `@export var col: Color`
 * exports with a type of `Color` will use a color picker in the editor
 `@export_color_no_alpha ...` is the same but with no alpha
 
-#### Nodes
+### Nodes
 * When the export is a `Node` type then you can drag a node from the current scene
 * A class that inherits `Node` will filter options i.e. `@export var x : BaseButton`
 * There is an older `NodePath` type that is similar
@@ -123,12 +123,12 @@ String args
 	* `@export_node_path var nodepath` for unfiltered
 	* `@export_node_path("Button")` for filtered 
 
-#### Resources
+### Resources
 When the export type is or inherits from 1`Resource` then additional options are available
 * It is best to provide a more specific type than `Resource` because the list is long and won't be as type-safe
 
 
-#### Exporting bit flags
+### Exporting bit flags
 https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-annotation-export-flags
 `@expoort_flags(...) var varname : int`
 * the must be `int` `Array[int]` `PackedByteArray` `PackedInt32Array` or `PackedInt64Array`
@@ -143,13 +143,13 @@ https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdsc
 There are special options for exporting layer selections: `@export_flags_...` where ... can be 
 * `2d_physics` `2d_render` `2d_navigation` `3d_physics` `3d_render` `3d_navigation`
 
-#### Enums
+### Enums
 https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-annotation-export-enum
 * Exports with an enum type are represented in the editor with a drop-down box
 * `@export_enum(...)` has the same syntax as `@export_flags`
 * the type can also be `String`
 
-#### Exporting arrays
+### Exporting arrays
 * Default values must be constant expressions
 * The editor will allow adding and removing items to the array
 * `@export var ints: Array[int] = [1,2,3]`
@@ -758,7 +758,7 @@ Array | no index | "{} v{}" | `["aname","3.0"]`
 
 
 
-## Core features
+# Core features
 https://docs.godotengine.org/en/stable/tutorials/scripting/index.html#core-features
 
 ### How to read the Godot API
@@ -851,6 +851,6 @@ Host file system
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTcxMDc3NTY3NywxNjk1MDI2MjgwLC0xOD
-cyNzk5NjY2XX0=
+eyJoaXN0b3J5IjpbNzg1NDM2NjYyLDE2OTUwMjYyODAsLTE4Nz
+I3OTk2NjZdfQ==
 -->
