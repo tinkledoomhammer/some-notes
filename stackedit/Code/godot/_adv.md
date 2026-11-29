@@ -51,7 +51,7 @@ https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exp
 * They are available for editing in the property editor
 * Exporting is done using the `@export` annotation
 * Export variables must be initialized to a constant expression and/or have a type specifier
-### Basic Use
+## Basic Use
 ```
 @export var number = 4
 @export var other: int
@@ -60,7 +60,7 @@ https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exp
 @export var node: Node
 ```
 
-### Grouping export
+## Grouping export
 * `@export_goup("group")` to group all subsequent exports
 * end by using a different export group
 	* an empty string is equivalent to no group
@@ -71,8 +71,9 @@ https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exp
 	* categories are higher level than groups
 	* they aren't collapsible
 	* they are presented visually in the same style as parent classes
-### Strings as paths
-```
+
+## Strings as paths
+```python
 @export_file var f
 @export_dir var d
 @export_file("*.txt") var f
@@ -82,7 +83,7 @@ https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exp
 @export_global_dir var gd
 ```
 Also: `@export_multiline var text`
-### Limiting editor input ranges
+## Limiting editor input ranges
 ```
 # Basic format : @export(min,max,increment)
 @export_range(0,20) var i1
@@ -102,7 +103,7 @@ String args
 * `"radians_as_degrees"` used for angles because built-in functions use radians
 	* also sets the degree sign as the suffix: `°`
 
-### Easing hints
+## Easing hints
 `@export_exp_easing var num`
 : exports a floating-poit property with an easing editor widget
 * additional hints can be provided as string args
@@ -110,12 +111,12 @@ String args
 	* `"positive_only"` limits values to be $>=0$
 
 
-### Colors
+## Colors
 `@export var col: Color`
 * exports with a type of `Color` will use a color picker in the editor
 `@export_color_no_alpha ...` is the same but with no alpha
 
-### Nodes
+## Nodes
 * When the export is a `Node` type then you can drag a node from the current scene
 * A class that inherits `Node` will filter options i.e. `@export var x : BaseButton`
 * There is an older `NodePath` type that is similar
@@ -123,7 +124,7 @@ String args
 	* `@export_node_path var nodepath` for unfiltered
 	* `@export_node_path("Button")` for filtered 
 
-### Resources
+## Resources
 When the export type is or inherits from 1`Resource` then additional options are available
 * It is best to provide a more specific type than `Resource` because the list is long and won't be as type-safe
 
@@ -158,26 +159,26 @@ https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdsc
 * other variants can be used with arrays: `@export_range` `@export_enum` etc
 
 
-#### `@export_storage`
+### `@export_storage`
 * exports fields that are not shown in the inspector
 * They are still serialized with the scene and will be duplicated by `Node.duplicate()` and `Resource.duplicate()`
 
 
-#### `@export_custom`
+### `@export_custom`
 Used to specify a variety of hints. see https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-annotation-export-custom
 
 
-#### `@export_tool_button`
+### `@export_tool_button`
 * used in tool scripts
 * Exports a callable as a clickable button
 * `@export_tool_button("Hello", "Callable") var hello_action = hello`
 		* The button is titled "Hello" and has the "Callable" icon
 		* The field is "hello_action" and clicking calls the member function `hello()`
 
-#### Setting exported variables from a tool script
+### Setting exported variables from a tool script
 If a tool script changes the value, the inspector won't automatically update unless `notify_property_list_changed()` is called
 
-#### Advanced Exports
+### Advanced Exports
 Object has some important methods:
  `Object._set()` `._get()` and `._get_property_list()` see https://docs.godotengine.org/en/stable/classes/class_object.html#class-object-private-method-get
  see also https://docs.godotengine.org/en/stable/tutorials/best_practices/godot_interfaces.html#doc-accessing-data-or-logic-from-object
@@ -185,7 +186,7 @@ and also https://docs.godotengine.org/en/stable/contributing/development/core_an
 
 
 
-## GDscript documentation comments
+# GDscript documentation comments
 * must start with `##` (double hash symbols)
 * Must immediately precede:
 	* a script member the top of the code (for function and script docs)
@@ -851,6 +852,6 @@ Host file system
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNzg1NDM2NjYyLDE2OTUwMjYyODAsLTE4Nz
+eyJoaXN0b3J5IjpbMjg4NTA2OTk0LDE2OTUwMjYyODAsLTE4Nz
 I3OTk2NjZdfQ==
 -->
