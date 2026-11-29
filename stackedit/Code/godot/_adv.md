@@ -668,17 +668,17 @@ func _on_body_entered(body: Node2D) -> void:
 
 
 
-## GDScript warning system
+# GDScript warning system
 https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/warning_system.html
 
-## GDScript format strings
+# GDScript format strings
 https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_format_string.html
 
 See also `String.format()` 
 
 Format strings use `%` as a special char. to include it as a literal, escape it with `%%`
 
-#### Multiple placeholders
+## Multiple placeholders
 ```
 var  format_string  =  "%s was reluctant to learn %s, but now he enjoys it."
 var  actual_string  =  format_string  %  ["Estragon",  "GDScript"]
@@ -686,7 +686,7 @@ var  actual_string  =  format_string  %  ["Estragon",  "GDScript"]
 print(actual_string)
 # Output: "Estragon was reluctant to learn GDScript, but now he enjoys it."
 ```
-#### Format Specifiers
+## Format Specifiers
 Placeholder types
 : only one per format specifier, must be the last character
 
@@ -712,7 +712,7 @@ char | meaning
 `-` | pad to the right will always use space instead of `0`
 `*`| **dynamic padding** expects an additional integer paremeter
 
-#### Padding
+## Padding
 * by default space-padds on the left
 * when using numbers for both padding and precision with `.` 
 	* the number before the `.`  sets the minimum overall length
@@ -722,7 +722,7 @@ char | meaning
 * `"%*.*f" %[7,3,8.888]` -> `"   8.889"
 
 
-### `String.format()`
+## `String.format()`
 in general the format is `some_string_format(vals [,placeholder)`
 * vals can be a dictionary or an array
 
@@ -762,32 +762,32 @@ Array | no index | "{} v{}" | `["aname","3.0"]`
 # Core features
 https://docs.godotengine.org/en/stable/tutorials/scripting/index.html#core-features
 
-### How to read the Godot API
+## How to read the Godot API
 
-### Debug
+## Debug
 
-### Idle and Physics processing
+## Idle and Physics processing
 
-### Groups
+## Groups
 
-### Nodes and scene instances
+## Nodes and scene instances
 
-### Overridable functions
+## Overridable functions
 
-### Cross-language scripting
+## Cross-language scripting
 
-### Creating script templates
+## Creating script templates
 
-### Evaluating expressions
+## Evaluating expressions
 
-### change scenes manually
+## change scenes manually
 
-### Instancing with signals
+## Instancing with signals
 
 
-### Pausing games and process mode
+## Pausing games and process mode
 
-### File system
+## File system
 Example:
 ```
 /project.godot
@@ -852,6 +852,6 @@ Host file system
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTg4NTM0OTc3LDE2OTUwMjYyODAsLTE4Nz
-I3OTk2NjZdfQ==
+eyJoaXN0b3J5IjpbMTI1MDY3NDg5NSwxNjk1MDI2MjgwLC0xOD
+cyNzk5NjY2XX0=
 -->
