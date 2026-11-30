@@ -55,11 +55,13 @@ print(target) #print the specified node
 #5 Initialize a NodePath
 #parent
 #Child.target_path = ".."
-
+#Child
+get_node(target_path) #use parent-specified node path
 ```
 
+Sibling dependencies should be injected by the parent
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTUzODE3MTE2OV19
+eyJoaXN0b3J5IjpbMTg1MTQ1MTI2Nl19
 -->
