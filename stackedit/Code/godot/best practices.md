@@ -8,11 +8,12 @@
 	* attaching a script to an object extends the methods, properties, and signals available in the ClassDB
 	
 ### Scenes
-
+> The behavior of scenes has many similarities to classes, so it makes sense to think of a scene as a class.
+They are
 * 
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTkyMDQzODM4MV19
+eyJoaXN0b3J5IjpbLTE2NzQ3MjY5MzVdfQ==
 -->
