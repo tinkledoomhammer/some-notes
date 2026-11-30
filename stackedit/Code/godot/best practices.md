@@ -9,11 +9,15 @@
 	
 ### Scenes
 > The behavior of scenes has many similarities to classes, so it makes sense to think of a scene as a class.
-They are
+* They are: reusable, instantiable, and inheritable
+* group of nodes
+* similar to creating nodes and adding them with `add_child()`
+
+Scenes often have a scripted root nodes. 
 * 
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE2NzQ3MjY5MzVdfQ==
+eyJoaXN0b3J5IjpbMTA4MjI2MTcwMV19
 -->
