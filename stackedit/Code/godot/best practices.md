@@ -37,12 +37,19 @@ $Child.signal_name.connect(method_on_parent)
 #paren
 $Child.method_name = "do"
 #Child
-call(method_name) # call the method that the p
+call(method_name) # call the method that the parent specified
+# requires that the child owns the method(?)
+
+#3 Initialize a Callable property
+#parent
+$child.func_propety = object.method
+#child
+func_property.call()
 
 ```
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEzMDQ3MDc4ODddfQ==
+eyJoaXN0b3J5IjpbLTE2MDAxNTgzNV19
 -->
