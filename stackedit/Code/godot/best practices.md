@@ -14,10 +14,16 @@
 * similar to creating nodes and adding them with `add_child()`
 
 Scenes often have a scripted root nodes. 
+The contents of a scene helps define
+* what nodes are available to the script
+* how they are organized
+* how they are initialized
+* what signal connections they offer
+
 * 
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTA4MjI2MTcwMV19
+eyJoaXN0b3J5IjpbNzQ2MTkxOTc4XX0=
 -->
