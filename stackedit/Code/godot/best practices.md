@@ -24,10 +24,10 @@ The contents of a scene helps define
 ** The scene is always an extensio of the script attached to its root node
 
 ## Scene organization
-
+** Design scenes with min
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTUzNzYxNjM2M119
+eyJoaXN0b3J5IjpbMTA5NTU3MDM2OF19
 -->
