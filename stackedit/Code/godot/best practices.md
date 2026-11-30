@@ -46,10 +46,20 @@ $child.func_propety = object.method
 #child
 func_property.call()
 
+#4 Initialoze a node or other object reeference
+#parent
+$child.target=self
+#child
+print(target) #print the specified node
+
+#5 Initialize a NodePath
+#parent
+#Child.target_path = ".."
+
 ```
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE2MDAxNTgzNV19
+eyJoaXN0b3J5IjpbLTUzODE3MTE2OV19
 -->
