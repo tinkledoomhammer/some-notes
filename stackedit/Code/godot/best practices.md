@@ -22,10 +22,12 @@ The contents of a scene helps define
 
 **Scene instances are objects**
 ** The scene is always an extensio of the script attached to its root node
-* 
+
+## Scene organization
+
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTU0NjAyNzAyXX0=
+eyJoaXN0b3J5IjpbLTUzNzYxNjM2M119
 -->
