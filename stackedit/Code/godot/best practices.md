@@ -26,10 +26,16 @@ The contents of a scene helps define
 ## Scene organization
 ** Design scenes with minimal dependencies **
 * Try to inject dependencies where possible
-* 
+```python
+# 3 ways to inject dependencies to children
+#1 Connect to a signal
+#parent
+$Child.signal_name.connect(method_on_parent)
+
+```
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbODE1NDQ3OTI4XX0=
+eyJoaXN0b3J5IjpbLTE5MzI2MzUzNDldfQ==
 -->
