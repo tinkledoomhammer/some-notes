@@ -20,10 +20,12 @@ The contents of a scene helps define
 * how they are initialized
 * what signal connections they offer
 
+**Scene instances are objects**
+** The scene is always an extensio of the script attached to its root node
 * 
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNzQ2MTkxOTc4XX0=
+eyJoaXN0b3J5IjpbLTU0NjAyNzAyXX0=
 -->
