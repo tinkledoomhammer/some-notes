@@ -28,14 +28,19 @@ The contents of a scene helps define
 * Try to inject dependencies where possible
 ```python
 # 3 ways to inject dependencies to children
-#1 Connect to a signal
+#1 Connect to a signal (child->parent action)
 #parent
 $Child.signal_name.connect(method_on_parent)
+#child signal_name.emit() # triggers behavior
+
+#2 Call a method
+#paren
+$Child.method_name
 
 ```
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE5MzI2MzUzNDldfQ==
+eyJoaXN0b3J5IjpbLTI3MDA2MDk5N119
 -->
