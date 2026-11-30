@@ -35,12 +35,14 @@ $Child.signal_name.connect(method_on_parent)
 
 #2 Call a method
 #paren
-$Child.method_name
+$Child.method_name = "do"
+#Child
+call(method_name) # call the method that the p
 
 ```
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTI3MDA2MDk5N119
+eyJoaXN0b3J5IjpbLTEzMDQ3MDc4ODddfQ==
 -->
