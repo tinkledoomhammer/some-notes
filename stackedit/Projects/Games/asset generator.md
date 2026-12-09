@@ -52,11 +52,11 @@ pointgenerator(circle)
 circle has point_at_theta, maybe point at time
 all paths have point at (time, length)
 
-
+p1 = path_from_segments(smoothness = 0.5, points = [.....]
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIzNzU2NjY4LC0xMDEwMzg3MTE3LDUxNz
-A4Nzk0NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
+eyJoaXN0b3J5IjpbLTM1ODgxOTc0MiwtMTAxMDM4NzExNyw1MT
+cwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
 -->
