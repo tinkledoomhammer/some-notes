@@ -43,14 +43,20 @@ To research: animation of godot's ArrayMesh class
 an example:
 design area = Vec3(1,1,2)
 c1 = circle( center = .5, .5, 0,  axis = +0,0,1, radius = 0.5, 0, 0 )
- center specified in design area, axis is the center of rotation (normal from center), radius is the point on the c
+ center specified in design area, axis is the center of rotation (normal from center), radius is the point on the circle where drawing starts
+ 
 
 c1 = circle (centerpoint, transform_to_host)
 pointgenerator(circle)
 
+circle has point_at_theta, maybe point at time
+all paths have point at (time, length)
+
+
+
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTQzMTMxOTM1OCwtMTAxMDM4NzExNyw1MT
-cwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
+eyJoaXN0b3J5IjpbLTIzNzU2NjY4LC0xMDEwMzg3MTE3LDUxNz
+A4Nzk0NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
