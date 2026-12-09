@@ -40,11 +40,12 @@ To research: animation of godot's ArrayMesh class
 	* 
 ** how do skeletons work? **
 
+an example:
 
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEwMTAzODcxMTcsNTE3MDg3OTQ0LDE3OD
-QwMTA5ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbLTEyMzExNTkyMzYsLTEwMTAzODcxMTcsNT
+E3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
 -->
