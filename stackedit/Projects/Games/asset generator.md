@@ -58,11 +58,17 @@ surfaces
 each stage has 2 things going on
 * parameterization/hardness
 * normals. can points have normals? probably for circles
-* 
+
+normals
+* circle has a center, axis, radius
+* the axis is a normal
+* to generate lines (i.e. from one circle to another) a normal should be used
+* to generate surfaces between 
+
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjg4NTY1NDQwLC0yMDUxMDQ1MjgyLC0zNT
-g4MTk3NDIsLTEwMTAzODcxMTcsNTE3MDg3OTQ0LDE3ODQwMTA5
-ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbMTg5NDQxMzU3MCwtMjA1MTA0NTI4MiwtMz
+U4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0NCwxNzg0MDEw
+OTg5LC03MTA0Nzc3MDldfQ==
 -->
