@@ -41,11 +41,15 @@ To research: animation of godot's ArrayMesh class
 ** how do skeletons work? **
 
 an example:
+design area = Vec3(1,2,1)
+c1 = circle( center = 0.5,
 
+c1 = circle (centerpoint, transform_to_host)
+pointgenerator(circle)
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEyMzExNTkyMzYsLTEwMTAzODcxMTcsNT
-E3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbMTU5NDc1NTg5MCwtMTAxMDM4NzExNyw1MT
+cwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
 -->
