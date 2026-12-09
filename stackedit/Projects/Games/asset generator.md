@@ -67,12 +67,16 @@ normals
 * at each stage, smoothness is a thing
 	* circles -> paths smooth means that all points are on the circle and normals are radial (not sure what non-radial normals would mean)
 	* paths carry over the normal they got from the circle's radius, perhaps with modification
-	* when the paths are used to generate surfaces, smoothness means that surface normals are int
+	* when the paths are used to generate surfaces, smoothness means that surface normals are interpolated beteen vertexes to generate fragment normals, where flatness means that the entire surfade gets the same (presumably averaged) normal
+
+parameterization
+* each object can have an arbitrary number of params
+* 
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTAwMzA2NjE0MCwtMjA1MTA0NTI4MiwtMz
-U4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0NCwxNzg0MDEw
-OTg5LC03MTA0Nzc3MDldfQ==
+eyJoaXN0b3J5IjpbLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1OD
+gxOTc0MiwtMTAxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4
+OSwtNzEwNDc3NzA5XX0=
 -->
