@@ -51,10 +51,18 @@ all paths have point at (time, length)
 
 p1 = path_from_segments(smoothness = 0.5, points = [.....]
 
+hard points
+point generators
+line generators
+surfaces
+each stage has 2 things going on
+* parameterization/hardness
+* normals. can points have normals? probably for circles
+* 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMT
-AxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3
-NzA5XX0=
+eyJoaXN0b3J5IjpbMjg4NTY1NDQwLC0yMDUxMDQ1MjgyLC0zNT
+g4MTk3NDIsLTEwMTAzODcxMTcsNTE3MDg3OTQ0LDE3ODQwMTA5
+ODksLTcxMDQ3NzcwOV19
 -->
