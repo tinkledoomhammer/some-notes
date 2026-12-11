@@ -116,9 +116,9 @@ seg3 box coords parent
 center-aligned, relative
 seg1
 	start [ 0, 0, 0]
-	bounds [0, -.5, -.5] to [2, .5, .5]
+	bounds [0, -.5, -.5] to [1, .5, .5]
 	joint(child)
-		center "local" [2, 0, 0]
+		center "local" [1, 0, 0] or ("end, center, center")
 		type hinge relative
 		axis [0, 0 ,1]
 		handle [1, 0, 0]
@@ -129,7 +129,9 @@ seg1
 			axis hinge.handle
 			start  // specify the origin of the axis?
 						 // or is there a standard?]
-		bounds(local) // the box of the 	
+		bounds(local) // the box of the 
+			minimum [0, -.3, -.3] 
+			maximum [	
 		
 ```
 
@@ -143,8 +145,8 @@ seg1
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNzA4MTk1ODY2LDE5MzcxNTMwNzUsLTE2Nz
-A0OTg1MzQsLTIwNzYzMjk1NTMsMjg0NTIxODM0LC02MTk3NTY2
-LC0yMDUxMDQ1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcxMTcsNT
-E3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbLTk4MDY5MTA3MiwxOTM3MTUzMDc1LC0xNj
+cwNDk4NTM0LC0yMDc2MzI5NTUzLDI4NDUyMTgzNCwtNjE5NzU2
+NiwtMjA1MTA0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LD
+UxNzA4Nzk0NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
