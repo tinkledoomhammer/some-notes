@@ -140,7 +140,11 @@ seg1
 			... arcs connecting the parent edge to the child
 	contents
 		child (seg2)
-			
+		surface parent-edge -> child-edge
+
+seg2
+	start [0,0,0]
+	design_bounds [0, -.5, -.5]	
 ```
 
 
@@ -153,8 +157,8 @@ seg1
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTc5MjI1Nzg1OSwxOTM3MTUzMDc1LC0xNj
-cwNDk4NTM0LC0yMDc2MzI5NTUzLDI4NDUyMTgzNCwtNjE5NzU2
-NiwtMjA1MTA0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LD
-UxNzA4Nzk0NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
+eyJoaXN0b3J5IjpbLTE5NjIzNzQzNTYsMTkzNzE1MzA3NSwtMT
+Y3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4MzQsLTYxOTc1
+NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNy
+w1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
 -->
