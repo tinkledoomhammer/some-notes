@@ -167,6 +167,9 @@ seg2 // or perhaps a way to duplicate + modify another object
 		bounds(local) // the box of the child
 			minimum [0, -.3, -.3] 
 			maximum [	0.6, .3, .3 ]
+	contents
+		child1
+		self.joint(parent).edge
 ```
 
 
@@ -179,7 +182,7 @@ seg2 // or perhaps a way to duplicate + modify another object
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTQ0MDA4NjUwNiw1NTg1NTc0OTAsMTkzNz
+eyJoaXN0b3J5IjpbLTE3NTY3MTE3Myw1NTg1NTc0OTAsMTkzNz
 E1MzA3NSwtMTY3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4
 MzQsLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMT
 AxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3
