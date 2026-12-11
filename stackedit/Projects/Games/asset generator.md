@@ -127,7 +127,9 @@ seg1
 		edge circle
 			center hinge.center
 			axis hinge.handle
-			start  [specify the origin of the axis? or is there a standard?]
+			start  // specify the origin of the axis?
+						 // or is there a standard?]
+		bounds(local) // the box of the 	
 		
 ```
 
@@ -141,8 +143,8 @@ seg1
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNDMzMjI2NjYsMTkzNzE1MzA3NSwtMTY3MD
-Q5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4MzQsLTYxOTc1NjYs
-LTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNyw1MT
-cwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
+eyJoaXN0b3J5IjpbNzA4MTk1ODY2LDE5MzcxNTMwNzUsLTE2Nz
+A0OTg1MzQsLTIwNzYzMjk1NTMsMjg0NTIxODM0LC02MTk3NTY2
+LC0yMDUxMDQ1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcxMTcsNT
+E3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
 -->
