@@ -82,7 +82,7 @@ x: right
 y: up
 z: toward camera
 
-finger: 3 segments
+finger: seg1 -> seg2 -> seg3
 joint segment 1->2 hinge
 	axis z
 	handle x
@@ -97,7 +97,7 @@ segment box3 start [1.8, 0, 0] size [0.5, 0.3, 0.3]
 ```
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbOTM0NDM4NTUzLC02MTk3NTY2LC0yMDUxMD
-Q1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcxMTcsNTE3MDg3OTQ0
-LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbMTk1MjQ0Mzc2MSwtNjE5NzU2NiwtMjA1MT
+A0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0
+NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
