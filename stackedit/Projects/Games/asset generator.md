@@ -118,10 +118,14 @@ seg1
 	start [ 0, 0, 0]
 	bounds [0, -.5, -.5] to [2, .5, .5]
 	joint(parent)
-		center [2, 0, 0]
-		type hinge
+		center "local" [2, 0, 0]
+		type hinge relative
 		axis [0, 0 ,1]
-		handle relati[1, 0, 0
+		handle [1, 0, 0]
+		minimum [1, 0, 0] // could this just be the same as handle
+		maximum [0, -1, 0]
+		
+		
 ```
 
 
@@ -134,8 +138,8 @@ seg1
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTA5NjQ3NzM2OSwxOTM3MTUzMDc1LC0xNj
-cwNDk4NTM0LC0yMDc2MzI5NTUzLDI4NDUyMTgzNCwtNjE5NzU2
-NiwtMjA1MTA0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LD
-UxNzA4Nzk0NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
+eyJoaXN0b3J5IjpbLTExNzg1NTk4MjAsMTkzNzE1MzA3NSwtMT
+Y3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4MzQsLTYxOTc1
+NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNy
+w1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
 -->
