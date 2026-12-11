@@ -171,7 +171,7 @@ seg2 // or perhaps a way to duplicate + modify another object
 		child1
 		surface straight join
 			self.joint(parent).edge
-			self.joint(child1).edge
+			self.joint(child1).edgesta
 ```
 
 
@@ -184,9 +184,9 @@ seg2 // or perhaps a way to duplicate + modify another object
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTExMzA5Nzc5Myw1NTg1NTc0OTAsMTkzNz
-E1MzA3NSwtMTY3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4
-MzQsLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMT
-AxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3
-NzA5XX0=
+eyJoaXN0b3J5IjpbLTE3NDY3ODIwNywtMTEzMDk3NzkzLDU1OD
+U1NzQ5MCwxOTM3MTUzMDc1LC0xNjcwNDk4NTM0LC0yMDc2MzI5
+NTUzLDI4NDUyMTgzNCwtNjE5NzU2NiwtMjA1MTA0NTI4MiwtMz
+U4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0NCwxNzg0MDEw
+OTg5LC03MTA0Nzc3MDldfQ==
 -->
