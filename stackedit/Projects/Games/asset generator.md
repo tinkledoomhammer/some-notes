@@ -142,7 +142,7 @@ seg1
 		child (seg2)
 		surface parent-edge -> child-edge
 
-seg2
+seg2 // or perhaps a way to duplicate + modify another object
 	start [0,0,0]
 	design_bounds_min [0, -.5, -.5]	
 	design_bounds_max [1, .5, .5 ]
@@ -166,7 +166,7 @@ seg2
 			radius unit_y
 		bounds(local) // the box of the child
 			minimum [0, -.3, -.3] 
-			maximum [	0.7, .3, .3 ]
+			maximum [	0.6, .3, .3 ]
 ```
 
 
@@ -179,8 +179,9 @@ seg2
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNTU4NTU3NDkwLDE5MzcxNTMwNzUsLTE2Nz
-A0OTg1MzQsLTIwNzYzMjk1NTMsMjg0NTIxODM0LC02MTk3NTY2
-LC0yMDUxMDQ1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcxMTcsNT
-E3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbLTQ0MDA4NjUwNiw1NTg1NTc0OTAsMTkzNz
+E1MzA3NSwtMTY3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4
+MzQsLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMT
+AxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3
+NzA5XX0=
 -->
