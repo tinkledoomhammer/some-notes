@@ -127,13 +127,15 @@ seg1
 		edge circle
 			center hinge.center
 			axis hinge.handle
-			start  // specify the origin of the axis?
-						 // or is there a standard?]
+			radius unit_y
 		bounds(local) // the box of the child
 			minimum [0, -.3, -.3] 
 			maximum [	0.7, .3, .3 ]
 	joint(parent)
-		edge c
+		edge circle
+			center self.center
+			axis unit_x
+			radius 
 ```
 
 
@@ -146,8 +148,8 @@ seg1
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTMwMTkxMTY0OCwxOTM3MTUzMDc1LC0xNj
-cwNDk4NTM0LC0yMDc2MzI5NTUzLDI4NDUyMTgzNCwtNjE5NzU2
-NiwtMjA1MTA0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LD
-UxNzA4Nzk0NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
+eyJoaXN0b3J5IjpbNzI3OTU1MDA0LDE5MzcxNTMwNzUsLTE2Nz
+A0OTg1MzQsLTIwNzYzMjk1NTMsMjg0NTIxODM0LC02MTk3NTY2
+LC0yMDUxMDQ1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcxMTcsNT
+E3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
 -->
