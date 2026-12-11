@@ -91,28 +91,39 @@ joint seg1-> seg2 hinge
 joint segment 2->3 hinge
 	same as the firrst joint
 
-seg1 box
+seg1 box coords local
 	start [ 0, 0, 0 ]
 	size [ 1, 0.4, 0.4 ]
 	seg1->2
 		location [ 1, 0.2, 0.2 ]
-seg2 box
+		
+seg2 box coords parent
 	start [ 1, 0, 0 ]
 	size [ 0.8, 0.35, 0.35 ]
 	seg2->seg3
 		location [ 1.8, 0.2+(0.5)0.35, 0.2+0.35/2 ]
 	seg1->2
 		location [ 1, 0.4/2, 0.4/2 ]
-seg3 box
+seg3 box coords parent
 	start [1.8, 0, 0]
 	size [0.5, 0.3, 0.3] 
 	seg2->3
 		//same as seg2.box
 
 ```
+
+
+
+
+
+
+.
+
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIwNzYzMjk1NTMsMjg0NTIxODM0LC02MT
-k3NTY2LC0yMDUxMDQ1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcx
-MTcsNTE3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbMTIxNDM0MTUyOCwtMjA3NjMyOTU1MywyOD
+Q1MjE4MzQsLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0
+MiwtMTAxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4OSwtNz
+EwNDc3NzA5XX0=
 -->
