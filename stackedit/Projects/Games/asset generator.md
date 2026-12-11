@@ -89,13 +89,15 @@ joint segment 1->2 hinge
 	zero: x, max : -y
 joint segment 2->1 hinge
 	same as the firrst joint
+
 segment box1 start [0,0,0] size [1, 0.4, 0.4]
-segment box2 start [1, 0, 0] size [0.8,  
+segment box2 start [1, 0, 0] size [0.8, 0.35, 0.35]
+segment box3 start [1.8, 0, 0] size [0.5, 0.3, 0.3] 
 
 ```
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIwOTM3MTM2NzAsLTYxOTc1NjYsLTIwNT
-EwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNyw1MTcwODc5
-NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
+eyJoaXN0b3J5IjpbOTM0NDM4NTUzLC02MTk3NTY2LC0yMDUxMD
+Q1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcxMTcsNTE3MDg3OTQ0
+LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
 -->
