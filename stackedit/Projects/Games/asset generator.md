@@ -77,7 +77,7 @@ parameterization
 * make sure that I can read it and then work on the interface
 
 ### a finger
-coord system
+```coord system
 x: right
 y: up
 z: toward camera
@@ -89,12 +89,13 @@ joint segment 1->2 hinge
 	zero: x, max : -y
 joint segment 2->1 hinge
 	same as the firrst joint
-segment box1 start [0,0,0
+segment box1 start [0,0,0] size [1, 0.4, 0.4]
+segment box2 start [1, 0, 0] size [0.8,  
 
-
+```
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTQyNzkwODQ3MCwtNjE5NzU2NiwtMjA1MT
-A0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0
-NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
+eyJoaXN0b3J5IjpbLTIwOTM3MTM2NzAsLTYxOTc1NjYsLTIwNT
+EwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNyw1MTcwODc5
+NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
 -->
