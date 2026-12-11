@@ -71,12 +71,18 @@ normals
 
 parameterization
 * each object can have an arbitrary number of params
-* 
+
+
+## new approach : type out a simple example
+* make sure that I can read it and then work on the interface
+
+### a finger
+
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1OD
-gxOTc0MiwtMTAxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4
-OSwtNzEwNDc3NzA5XX0=
+eyJoaXN0b3J5IjpbMTk4NzIzNTUyNiwtNjE5NzU2NiwtMjA1MT
+A0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0
+NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
