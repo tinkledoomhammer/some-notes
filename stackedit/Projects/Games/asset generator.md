@@ -89,7 +89,7 @@ joint seg1-> seg2 hinge
 	zero: unit_x
 	max : - unit_y
 joint segment 2->3 hinge
-	same as the firrst joint
+	same as the first joint
 
 seg1 box coords local
 	start [ 0, 0, 0 ]
@@ -112,6 +112,11 @@ seg3 box coords parent
 	seg2->3
 		//same as seg2.box
 
+
+center-aligned, relative
+seg1
+	start [ 0, 0, 0]
+	bounds [0, -.5, -.5]
 ```
 
 
@@ -124,8 +129,8 @@ seg3 box coords parent
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTkzNzE1MzA3NSwtMTY3MDQ5ODUzNCwtMj
-A3NjMyOTU1MywyODQ1MjE4MzQsLTYxOTc1NjYsLTIwNTEwNDUy
-ODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNyw1MTcwODc5NDQsMT
-c4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
+eyJoaXN0b3J5IjpbLTE1NzgzNjExMDQsMTkzNzE1MzA3NSwtMT
+Y3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4MzQsLTYxOTc1
+NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNy
+w1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
 -->
