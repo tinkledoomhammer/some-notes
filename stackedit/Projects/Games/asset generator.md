@@ -96,7 +96,9 @@ seg1 box coords local
 	size [ 1, 0.4, 0.4 ]
 	seg1->2
 		location [ 1, 0.2, 0.2 ]
-		
+		bond circle
+			center [ 1, 0.2, 0.2 ]
+			axis [ 1, 0 , 0]
 seg2 box coords parent
 	start [ 1, 0, 0 ]
 	size [ 0.8, 0.35, 0.35 ]
@@ -122,7 +124,7 @@ seg3 box coords parent
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTIxNDM0MTUyOCwtMjA3NjMyOTU1MywyOD
+eyJoaXN0b3J5IjpbMTIzODk0OTE2OSwtMjA3NjMyOTU1MywyOD
 Q1MjE4MzQsLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0
 MiwtMTAxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4OSwtNz
 EwNDc3NzA5XX0=
