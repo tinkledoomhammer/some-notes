@@ -117,14 +117,17 @@ center-aligned, relative
 seg1
 	start [ 0, 0, 0]
 	bounds [0, -.5, -.5] to [2, .5, .5]
-	joint(parent)
+	joint(child)
 		center "local" [2, 0, 0]
 		type hinge relative
 		axis [0, 0 ,1]
 		handle [1, 0, 0]
 		minimum [1, 0, 0] // could this just be the same as handle
 		maximum [0, -1, 0]
-		
+		edge circle
+			center hinge.center
+			axis hinge.handle
+			start  [specify the origin of the axis? or is there a standard?]
 		
 ```
 
@@ -138,8 +141,8 @@ seg1
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTExNzg1NTk4MjAsMTkzNzE1MzA3NSwtMT
-Y3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4MzQsLTYxOTc1
-NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNy
-w1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
+eyJoaXN0b3J5IjpbNDMzMjI2NjYsMTkzNzE1MzA3NSwtMTY3MD
+Q5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4MzQsLTYxOTc1NjYs
+LTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMTAxMDM4NzExNyw1MT
+cwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3NzA5XX0=
 -->
