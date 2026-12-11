@@ -77,12 +77,20 @@ parameterization
 * make sure that I can read it and then work on the interface
 
 ### a finger
+coord system
+x: right
+y: up
+z: toward camera
 
+finger: 3 segments
+joint segment 1->2 hinge
+	axis z
+	
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTk4NzIzNTUyNiwtNjE5NzU2NiwtMjA1MT
+eyJoaXN0b3J5IjpbMjA4Njk2NjgxNywtNjE5NzU2NiwtMjA1MT
 A0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0
 NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
