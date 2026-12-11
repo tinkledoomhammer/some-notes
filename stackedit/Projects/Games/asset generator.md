@@ -85,12 +85,16 @@ z: toward camera
 finger: 3 segments
 joint segment 1->2 hinge
 	axis z
-	
+	handle x
+	zero: x, max : -y
+joint segment 2->1 hinge
+	same as the firrst joint
+segment box1 start [0,0,0
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjA4Njk2NjgxNywtNjE5NzU2NiwtMjA1MT
+eyJoaXN0b3J5IjpbMTQyNzkwODQ3MCwtNjE5NzU2NiwtMjA1MT
 A0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0
 NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
