@@ -99,13 +99,15 @@ seg2 box
 	start [ 1, 0, 0 ]
 	size [ 0.8, 0.35, 0.35 ]
 	seg1->seg2
-		location [ 1.8
+		location [ 1.8, 0.2+(0.5)0.35, 0.2+0.35/2 ]
+	seg2->3
+		location [
 segment box3 start [1.8, 0, 0] size [0.5, 0.3, 0.3] 
 
 ```
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTA2NjM2ODYzNiwtNjE5NzU2NiwtMjA1MT
+eyJoaXN0b3J5IjpbLTUwMzczMDAzMywtNjE5NzU2NiwtMjA1MT
 A0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LDUxNzA4Nzk0
 NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
