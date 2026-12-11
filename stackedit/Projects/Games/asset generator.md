@@ -169,7 +169,9 @@ seg2 // or perhaps a way to duplicate + modify another object
 			maximum [	0.6, .3, .3 ]
 	contents
 		child1
-		self.joint(parent).edge
+		surface straight join
+			self.joint(parent).edge
+			self.joint(child1).edge
 ```
 
 
@@ -182,7 +184,7 @@ seg2 // or perhaps a way to duplicate + modify another object
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE3NTY3MTE3Myw1NTg1NTc0OTAsMTkzNz
+eyJoaXN0b3J5IjpbLTExMzA5Nzc5Myw1NTg1NTc0OTAsMTkzNz
 E1MzA3NSwtMTY3MDQ5ODUzNCwtMjA3NjMyOTU1MywyODQ1MjE4
 MzQsLTYxOTc1NjYsLTIwNTEwNDUyODIsLTM1ODgxOTc0MiwtMT
 AxMDM4NzExNyw1MTcwODc5NDQsMTc4NDAxMDk4OSwtNzEwNDc3
