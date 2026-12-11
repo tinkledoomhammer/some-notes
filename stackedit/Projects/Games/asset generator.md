@@ -135,7 +135,12 @@ seg1
 		edge circle
 			center self.center
 			axis unit_x
-			radius 
+			radius unit_y
+		contents 
+			... arcs connecting the parent edge to the child
+	contents
+		child (seg2)
+			
 ```
 
 
@@ -148,8 +153,8 @@ seg1
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNzI3OTU1MDA0LDE5MzcxNTMwNzUsLTE2Nz
-A0OTg1MzQsLTIwNzYzMjk1NTMsMjg0NTIxODM0LC02MTk3NTY2
-LC0yMDUxMDQ1MjgyLC0zNTg4MTk3NDIsLTEwMTAzODcxMTcsNT
-E3MDg3OTQ0LDE3ODQwMTA5ODksLTcxMDQ3NzcwOV19
+eyJoaXN0b3J5IjpbLTc5MjI1Nzg1OSwxOTM3MTUzMDc1LC0xNj
+cwNDk4NTM0LC0yMDc2MzI5NTUzLDI4NDUyMTgzNCwtNjE5NzU2
+NiwtMjA1MTA0NTI4MiwtMzU4ODE5NzQyLC0xMDEwMzg3MTE3LD
+UxNzA4Nzk0NCwxNzg0MDEwOTg5LC03MTA0Nzc3MDldfQ==
 -->
