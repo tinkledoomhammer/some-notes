@@ -124,7 +124,7 @@ impl ISprite2D for Player{
         godot_print!("Hello, world!");
         Self { speed: 400.0,
             angular_speed: std::f64::consts::PI,
-            base
+            base,
         }
     }
 
@@ -243,7 +243,7 @@ use godot::classes::ISprite2D;
 impl ISprite2D for Player {
 	fn init(base: Base<Sprite2D) -> self {
 		godot_print!("Hello, world!");
-		Self{speed:4000...,base}
+		Self{speed:4000,  ... , base}
 	}
 }
 ```
@@ -389,9 +389,9 @@ label.set_text(&lastString);
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEwNDIxMzUxMjUsLTgxMTc0ODQ4MywtMj
-EzMDQ5ODE1MywtMTc1NTMwNDg0MywtMTEyNDYxMzE2MCw2NzQy
-NTM4ODAsLTg4MDUwMzc2MSwtMjA1NDYyMDMzNCwtMTI5MzY5Mz
-AwOSwtMTg2MDA5MzExMiwtNzMzMTgyNzY1LC0xMzkzMTc3ODgw
-LC0xNzExMjAwNTMzXX0=
+eyJoaXN0b3J5IjpbLTU0MDQ3NDMwOSwtMTA0MjEzNTEyNSwtOD
+ExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1MzA0ODQzLC0xMTI0
+NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNzYxLC0yMDU0NjIwMz
+M0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEyLC03MzMxODI3NjUs
+LTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ==
 -->
