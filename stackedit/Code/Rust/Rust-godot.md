@@ -410,8 +410,11 @@ ints[1] = 5;
 let bytes_slice : &[u8] = b.as_slice();
 let ints_slice: &mut[i32] = i.as_mut_slice();
 let part: PackedByteArray = bytes.subarray(1,3);
-assert_eq!
+assert_eq!(part.as_slice(), &[0x0B, 0x0c]);
 ```
+** Packed Arrays are copy-on-write ** (cow)
+* will be coppied only and completely once mutated
+
 
 ## 3.2 Objects
 ## 3.3 Calling functions
@@ -432,9 +435,10 @@ assert_eq!
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTgxMjY1ODQyNSwtNTQwNDc0MzA5LC0xMD
-QyMTM1MTI1LC04MTE3NDg0ODMsLTIxMzA0OTgxNTMsLTE3NTUz
-MDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3Nj
-EsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIs
-LTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUzM119
+eyJoaXN0b3J5IjpbLTE2NTEzOTYwNjUsLTU0MDQ3NDMwOSwtMT
+A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
+MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
+YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
+LC03MzMxODI3NjUsLTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ
+==
 -->
