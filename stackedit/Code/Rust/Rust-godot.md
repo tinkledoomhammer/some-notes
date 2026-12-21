@@ -371,7 +371,9 @@ Outside of argument contexts, `From`  in is implemented
  **in particular,  c-string literals i.e. `c"string"` can be cast to `StringName` **
 
 ### Arrays and Dictionaries
-
+`Array<T>` is the generic collection
+`VariantArray` is an alias for `Array<Variant>`
+`Dictionary` 
 
 ## 3.2 Objects
 ## 3.3 Calling functions
@@ -392,10 +394,9 @@ Outside of argument contexts, `From`  in is implemented
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE5NTc5NjU3NjEsLTU0MDQ3NDMwOSwtMT
-A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
-MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
-YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
-LC03MzMxODI3NjUsLTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ
-==
+eyJoaXN0b3J5IjpbMTI3Nzg1NTIyNCwtNTQwNDc0MzA5LC0xMD
+QyMTM1MTI1LC04MTE3NDg0ODMsLTIxMzA0OTgxNTMsLTE3NTUz
+MDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3Nj
+EsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIs
+LTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUzM119
 -->
