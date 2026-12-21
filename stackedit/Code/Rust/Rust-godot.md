@@ -396,8 +396,12 @@ assert_eq!(c.len(),2);
 assert_eq(c.get("int"), Some(42.to_variant()));
 let mut d = c.c.clone();
 d.insert("float", 3.14);
-assert!(c.contains_key("float")); // original 
+assert!(c.contains_key("float")); // original dict is modified
+
+`.iter_shared()` works much like `.iter()` but does not give unique access
 ```
+
+
 
 ## 3.2 Objects
 ## 3.3 Calling functions
@@ -418,10 +422,9 @@ assert!(c.contains_key("float")); // original
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIxMDU3NjM4NDgsLTU0MDQ3NDMwOSwtMT
-A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
-MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
-YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
-LC03MzMxODI3NjUsLTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ
-==
+eyJoaXN0b3J5IjpbNjkxMDkwNjI4LC01NDA0NzQzMDksLTEwND
+IxMzUxMjUsLTgxMTc0ODQ4MywtMjEzMDQ5ODE1MywtMTc1NTMw
+NDg0MywtMTEyNDYxMzE2MCw2NzQyNTM4ODAsLTg4MDUwMzc2MS
+wtMjA1NDYyMDMzNCwtMTI5MzY5MzAwOSwtMTg2MDA5MzExMiwt
+NzMzMTgyNzY1LC0xMzkzMTc3ODgwLC0xNzExMjAwNTMzXX0=
 -->
