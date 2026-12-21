@@ -381,7 +381,11 @@ let b = varray!]1,"two",3]; // Array<Variant>
 let c = vdict!["key": "value"};//Dictionary
 ```
 ** Both are ref-counted** so `.clone()` will create another reference, not a copy
-`
+`[]` operator is absent (**NO** `Index` or `IndexMut` traits)
+* `.at()` is provided instead, 
+* `.at()` returns by value
+* (does it always return a variant?)
+* 
 ## 3.2 Objects
 ## 3.3 Calling functions
 # 4 Registering Rust Symbols
@@ -401,10 +405,9 @@ let c = vdict!["key": "value"};//Dictionary
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEzNzA0MjM4OTEsLTU0MDQ3NDMwOSwtMT
-A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
-MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
-YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
-LC03MzMxODI3NjUsLTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ
-==
+eyJoaXN0b3J5IjpbNjMxOTUzNzY3LC01NDA0NzQzMDksLTEwND
+IxMzUxMjUsLTgxMTc0ODQ4MywtMjEzMDQ5ODE1MywtMTc1NTMw
+NDg0MywtMTEyNDYxMzE2MCw2NzQyNTM4ODAsLTg4MDUwMzc2MS
+wtMjA1NDYyMDMzNCwtMTI5MzY5MzAwOSwtMTg2MDA5MzExMiwt
+NzMzMTgyNzY1LC0xMzkzMTc3ODgwLC0xNzExMjAwNTMzXX0=
 -->
