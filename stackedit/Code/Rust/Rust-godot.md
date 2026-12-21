@@ -368,7 +368,7 @@ label.set_text(&lastString);
 ```
 
 Outside of argument contexts, `From`  in is implemented 
-*in particular, `
+*in particular,  c-string literals i.e. `c"string"` can be cast to `StringName`
 
 ### Arrays and Dictionaries
 
@@ -392,9 +392,10 @@ Outside of argument contexts, `From`  in is implemented
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTQ5Nzk3MjU4MSwtNTQwNDc0MzA5LC0xMD
-QyMTM1MTI1LC04MTE3NDg0ODMsLTIxMzA0OTgxNTMsLTE3NTUz
-MDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3Nj
-EsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIs
-LTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUzM119
+eyJoaXN0b3J5IjpbLTE3NzQ1ODA3MjUsLTU0MDQ3NDMwOSwtMT
+A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
+MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
+YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
+LC03MzMxODI3NjUsLTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ
+==
 -->
