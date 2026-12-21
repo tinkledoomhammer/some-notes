@@ -386,8 +386,13 @@ let c = vdict!["key": "value"};//Dictionary
 * `.at()` returns by value
 * panics
 * `.get()` returns an `Option`
-* (does it always return a variant?)
-* 
+* `.set()` assigns a value
+```rust
+let c = vdict!{
+	"str": "hello",
+	"int": 42,
+```
+
 ## 3.2 Objects
 ## 3.3 Calling functions
 # 4 Registering Rust Symbols
@@ -407,10 +412,9 @@ let c = vdict!["key": "value"};//Dictionary
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE0ODEwMDE5NDEsLTU0MDQ3NDMwOSwtMT
-A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
-MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
-YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
-LC03MzMxODI3NjUsLTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ
-==
+eyJoaXN0b3J5IjpbLTYzOTcwNDE2NCwtNTQwNDc0MzA5LC0xMD
+QyMTM1MTI1LC04MTE3NDg0ODMsLTIxMzA0OTgxNTMsLTE3NTUz
+MDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3Nj
+EsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIs
+LTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUzM119
 -->
