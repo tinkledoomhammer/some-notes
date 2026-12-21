@@ -377,9 +377,11 @@ Outside of argument contexts, `From`  in is implemented
 Three macros are provided to construct these collections
 ```rust
 let a = array![1,2,3]; // Array<i64>
-let b =
+let b = varray!]1,"two",3]; // Array<Variant>
+let c = vdict!["key": "value"};//Dictionary
 ```
-
+** Both are ref-counted** so `.clone()` will create another reference, not a copy
+`
 ## 3.2 Objects
 ## 3.3 Calling functions
 # 4 Registering Rust Symbols
@@ -399,9 +401,10 @@ let b =
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTU5Njg0MzEzOSwtNTQwNDc0MzA5LC0xMD
-QyMTM1MTI1LC04MTE3NDg0ODMsLTIxMzA0OTgxNTMsLTE3NTUz
-MDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3Nj
-EsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIs
-LTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUzM119
+eyJoaXN0b3J5IjpbLTEzNzA0MjM4OTEsLTU0MDQ3NDMwOSwtMT
+A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
+MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
+YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
+LC03MzMxODI3NjUsLTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ
+==
 -->
