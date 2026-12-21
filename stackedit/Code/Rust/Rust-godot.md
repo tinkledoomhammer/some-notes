@@ -367,6 +367,9 @@ label.set_text(&gstring);
 label.set_text(&lastString);
 ```
 
+Outside of argument contexts, `From`  in is implemented 
+*in particular, `
+
 ### Arrays and Dictionaries
 
 
@@ -389,9 +392,9 @@ label.set_text(&lastString);
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTU0MDQ3NDMwOSwtMTA0MjEzNTEyNSwtOD
-ExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1MzA0ODQzLC0xMTI0
-NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNzYxLC0yMDU0NjIwMz
-M0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEyLC03MzMxODI3NjUs
-LTEzOTMxNzc4ODAsLTE3MTEyMDA1MzNdfQ==
+eyJoaXN0b3J5IjpbMTQ5Nzk3MjU4MSwtNTQwNDc0MzA5LC0xMD
+QyMTM1MTI1LC04MTE3NDg0ODMsLTIxMzA0OTgxNTMsLTE3NTUz
+MDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3Nj
+EsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIs
+LTczMzE4Mjc2NSwtMTM5MzE3Nzg4MCwtMTcxMTIwMDUzM119
 -->
