@@ -404,7 +404,9 @@ assert!(c.contains_key("float")); // original dict is modified
 ### Packed Arrays
 `Packed*Array` i.e `PakcedByteArray` or `PackedVector3Array`
 ```rust
-let bytes = PackedByteArray::from(
+let bytes = PackedByteArray::from(&[0x0A, 0x0B, 0x0C]);
+let ints = PackedInt32Array::fromm(&[1,2,3]);
+ints[1]
 ```
 
 ## 3.2 Objects
@@ -426,7 +428,7 @@ let bytes = PackedByteArray::from(
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE5Mzc1MDEyMjksLTU0MDQ3NDMwOSwtMT
+eyJoaXN0b3J5IjpbLTE0ODM2NDIwMjYsLTU0MDQ3NDMwOSwtMT
 A0MjEzNTEyNSwtODExNzQ4NDgzLC0yMTMwNDk4MTUzLC0xNzU1
 MzA0ODQzLC0xMTI0NjEzMTYwLDY3NDI1Mzg4MCwtODgwNTAzNz
 YxLC0yMDU0NjIwMzM0LC0xMjkzNjkzMDA5LC0xODYwMDkzMTEy
