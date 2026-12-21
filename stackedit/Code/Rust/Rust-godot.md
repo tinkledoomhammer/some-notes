@@ -373,7 +373,12 @@ Outside of argument contexts, `From`  in is implemented
 ### Arrays and Dictionaries
 `Array<T>` is the generic collection
 `VariantArray` is an alias for `Array<Variant>`
-`Dictionary` 
+`Dictionary` is only supported where both key and value are `Variant`s
+Three macros are provided to construct these collections
+```rust
+let a = array![1,2,3]; // Array<i64>
+let b =
+```
 
 ## 3.2 Objects
 ## 3.3 Calling functions
@@ -394,7 +399,7 @@ Outside of argument contexts, `From`  in is implemented
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTI3Nzg1NTIyNCwtNTQwNDc0MzA5LC0xMD
+eyJoaXN0b3J5IjpbMTU5Njg0MzEzOSwtNTQwNDc0MzA5LC0xMD
 QyMTM1MTI1LC04MTE3NDg0ODMsLTIxMzA0OTgxNTMsLTE3NTUz
 MDQ4NDMsLTExMjQ2MTMxNjAsNjc0MjUzODgwLC04ODA1MDM3Nj
 EsLTIwNTQ2MjAzMzQsLTEyOTM2OTMwMDksLTE4NjAwOTMxMTIs
